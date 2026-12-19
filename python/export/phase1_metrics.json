@@ -1,0 +1,26 @@
+{
+  "architecture": "784-16-10",
+  "acc_float32": 0.9542,
+  "acc_8bit_input_8bit_weight": 0.9586,
+  "binary_models": {
+    "w8": {
+      "w_bits": 8,
+      "s1_shift": 3,
+      "softmax_scale": 0.0011214501170168623,
+      "acc_std_bin": 0.9418,
+      "acc_mouse_aug": 0.9317,
+      "max_abs_acc1": 2498,
+      "max_abs_score": 32095
+    },
+    "w4": {
+      "w_bits": 4,
+      "s1_shift": 0,
+      "softmax_scale": 0.04603120807402548,
+      "acc_std_bin": 0.9367,
+      "acc_mouse_aug": 0.9208,
+      "max_abs_acc1": 152,
+      "max_abs_score": 862
+    }
+  },
+  "elapsed_seconds": 108.96
+}

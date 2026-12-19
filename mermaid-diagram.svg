@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 992.2898749999998 1204.5" width="992.2898749999998" height="1204.5" style="--bg:#18181B;--fg:#F4F4F5;--line:#71717A;--muted:#A1A1AA;--surface:#27272A;--border:#3F3F46;background:var(--bg)">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap');
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<g class="subgraph" data-id="ACCEL" data-label="nn_accel_avalon (Base 0x101100)">
+  <rect x="40" y="130.9" width="912.2898749999998" height="1033.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="40" y="130.9" width="912.2898749999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="52" y="144.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">nn_accel_avalon (Base 0x101100)</text>
+<g class="subgraph" data-id="CORE" data-label="nn_core FSM (9 states, 3,319 cycles)">
+  <rect x="161.075" y="316.5" width="775.2148749999999" height="707.3" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <rect x="161.075" y="316.5" width="775.2148749999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
+  <text x="173.075" y="330.5" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">nn_core FSM (9 states, 3,319 cycles)</text>
+</g>
+</g>
+<polyline class="edge" data-from="CPU" data-to="REGS" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="690.7284374999999,76.9 690.7284374999998,174.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="REGS" data-to="FSM" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="690.7284374999999,262.5 690.7284374999999,308.5 581.3675,308.5 581.3675,360.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="REGS" data-to="SCORES" data-style="solid" data-arrow-start="true" data-arrow-end="true" points="690.7284374999999,262.5 690.7284374999999,308.5 786.222375,308.5 786.222375,954" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" marker-start="url(#arrowhead-start)" />
+<polyline class="edge" data-from="FSM" data-to="IMGRAM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="581.3675,448.1 581.3675,476.32500000000005 119.38333333333333,476.32500000000005 119.38333333333333,1077.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="IMGRAM" data-to="LANES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="111.07499999999999,946.9 111.07499999999999,155.60000000000002 377.12399999999997,155.60000000000002 377.12399999999997,447.9 363.6125833333333,447.9 363.6125833333333,483.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="REGS" data-to="IMGRAM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="690.7284374999999,262.5 690.7284374999999,308.5 182.76666666666665,308.5 182.76666666666665,1077.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FSM" data-to="W1ROM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="581.3675,448.1 581.3675,476.32500000000005 565.658875,476.32500000000005 565.658875,504.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="FSM" data-to="W2ROM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="581.3675,448.1 581.3675,476.32500000000005 673.697875,476.32500000000005 673.697875,614.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="W1ROM" data-to="LANES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="565.658875,575.25 565.658875,595.025 403.6125833333333,595.025 403.6125833333333,614.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B1LUT" data-to="LANES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="297.5995,558.35 297.5995,595.025 403.6125833333333,595.025 403.6125833333333,614.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="LANES" data-to="HMEM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="403.6125833333333,685.5 403.6125833333333,733.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="HMEM" data-to="MAC2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="403.6125833333333,787.3 403.6125833333333,811.3 667.2980833333332,811.3 667.2980833333332,835.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="W2ROM" data-to="MAC2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="673.697875,685.5 673.697875,811.3 667.2980833333332,811.3 667.2980833333332,835.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B2LUT" data-to="MAC2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="794.222375,787.3 794.222375,811.3 667.2980833333332,811.3 667.2980833333332,835.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="MAC2" data-to="SCORES" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="667.2980833333332,906 667.2980833333332,918 751.5332083333333,918 751.5332083333333,954" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="CPU" data-label="Nios II/e CPU (50 MHz Avalon-MM)" data-shape="rectangle">
+  <rect x="570.4594374999999" y="40" width="240.53799999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="690.7284374999999" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Nios II/e CPU (50 MHz Avalon-MM)</text>
+</g>
+<g class="node" data-id="REGS" data-label="Avalon Registers
+0x00 CTRL | 0x01 STATUS | 0x02 PRED
+0x03 CYCLES | 0x04-0x0D SCORES
+0x0E CONFIG | 0x10-0x28 IMG_BUF" data-shape="rectangle">
+  <rect x="554.5279374999999" y="174.9" width="272.40099999999995" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="690.7284374999999" y="218.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="690.7284374999999" dy="-20.8">Avalon Registers</tspan><tspan x="690.7284374999999" dy="16.900000000000002">0x00 CTRL | 0x01 STATUS | 0x02 PRED</tspan><tspan x="690.7284374999999" dy="16.900000000000002">0x03 CYCLES | 0x04-0x0D SCORES</tspan><tspan x="690.7284374999999" dy="16.900000000000002">0x0E CONFIG | 0x10-0x28 IMG_BUF</tspan></text>
+</g>
+<g class="node" data-id="IMGRAM" data-label="Dual-Port IMG_BUF RAM
+32 x 32-bit (holds 784 bits)
+Bit mux -&gt; 1-bit img_bit" data-shape="rectangle">
+  <rect x="56" y="1077.8" width="190.14999999999998" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="151.075" y="1113.1499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="151.075" dy="-12.350000000000001">Dual-Port IMG_BUF RAM</tspan><tspan x="151.075" dy="16.900000000000002">32 x 32-bit (holds 784 bits)</tspan><tspan x="151.075" dy="16.900000000000002">Bit mux -&gt; 1-bit img_bit</tspan></text>
+</g>
+<g class="node" data-id="FSM" data-label="Controller FSM
+IDLE -&gt; L1_INIT/RUN/FLUSH (4 passes x 784)
+-&gt; L2_INIT/RUN/FLUSH (10 x 16)
+-&gt; ARGMAX (9 cyc) -&gt; DONE" data-shape="rectangle">
+  <rect x="428.12399999999997" y="360.5" width="306.48699999999997" height="87.60000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="581.3675" y="404.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="581.3675" dy="-20.8">Controller FSM</tspan><tspan x="581.3675" dy="16.900000000000002">IDLE -&gt; L1_INIT/RUN/FLUSH (4 passes x 784)</tspan><tspan x="581.3675" dy="16.900000000000002">-&gt; L2_INIT/RUN/FLUSH (10 x 16)</tspan><tspan x="581.3675" dy="16.900000000000002">-&gt; ARGMAX (9 cyc) -&gt; DONE</tspan></text>
+</g>
+<g class="node" data-id="W1ROM" data-label="u_w1_rom (M4K ROM)
+3,136 words x 32 bits
+(w1_p4_w8.mif, 100,352 bits)" data-shape="rectangle">
+  <rect x="467.6198749999999" y="504.55" width="196.078" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="565.658875" y="539.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="565.658875" dy="-12.350000000000001">u_w1_rom (M4K ROM)</tspan><tspan x="565.658875" dy="16.900000000000002">3,136 words x 32 bits</tspan><tspan x="565.658875" dy="16.900000000000002">(w1_p4_w8.mif, 100,352 bits)</tspan></text>
+</g>
+<g class="node" data-id="B1LUT" data-label="B1 Constants (LUT)
+16 x int16 (nn_params_pkg.vhd)" data-shape="rectangle">
+  <rect x="188.075" y="504.55" width="219.04899999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="297.5995" y="531.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="297.5995" dy="-3.9000000000000012">B1 Constants (LUT)</tspan><tspan x="297.5995" dy="16.900000000000002">16 x int16 (nn_params_pkg.vhd)</tspan></text>
+</g>
+<g class="node" data-id="LANES" data-label="P = 4 Parallel Layer-1 Lanes
+4 x 24-bit conditional adders
++ ReLU &gt;&gt; 3 + uint8 clamp" data-shape="rectangle">
+  <rect x="301.1275833333333" y="614.8" width="204.96999999999997" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="403.6125833333333" y="650.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="403.6125833333333" dy="-12.350000000000001">P = 4 Parallel Layer-1 Lanes</tspan><tspan x="403.6125833333333" dy="16.900000000000002">4 x 24-bit conditional adders</tspan><tspan x="403.6125833333333" dy="16.900000000000002">+ ReLU &gt;&gt; 3 + uint8 clamp</tspan></text>
+</g>
+<g class="node" data-id="HMEM" data-label="Hidden Activations h_mem
+16 x 8-bit registers" data-shape="rectangle">
+  <rect x="307.0555833333333" y="733.5" width="193.11399999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="403.6125833333333" y="760.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="403.6125833333333" dy="-3.9000000000000012">Hidden Activations h_mem</tspan><tspan x="403.6125833333333" dy="16.900000000000002">16 x 8-bit registers</tspan></text>
+</g>
+<g class="node" data-id="W2ROM" data-label="u_w2_rom (M4K ROM)
+160 words x 8 bits
+(w2_w8.mif, 1,280 bits)" data-shape="rectangle">
+  <rect x="588.255875" y="614.8" width="170.88399999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="673.697875" y="650.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="673.697875" dy="-12.350000000000001">u_w2_rom (M4K ROM)</tspan><tspan x="673.697875" dy="16.900000000000002">160 words x 8 bits</tspan><tspan x="673.697875" dy="16.900000000000002">(w2_w8.mif, 1,280 bits)</tspan></text>
+</g>
+<g class="node" data-id="B2LUT" data-label="B2 Constants (LUT)
+10 x int16 (nn_params_pkg.vhd)" data-shape="rectangle">
+  <rect x="684.6978750000001" y="733.5" width="219.04899999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="794.222375" y="760.4" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="794.222375" dy="-3.9000000000000012">B2 Constants (LUT)</tspan><tspan x="794.222375" dy="16.900000000000002">10 x int16 (nn_params_pkg.vhd)</tspan></text>
+</g>
+<g class="node" data-id="MAC2" data-label="Layer-2 Sequential MAC
+1 x 9x9 Embedded Multiplier
++ 24-bit accumulator" data-shape="rectangle">
+  <rect x="567.4065833333333" y="835.3" width="199.78299999999993" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="667.2980833333332" y="870.65" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="667.2980833333332" dy="-12.350000000000001">Layer-2 Sequential MAC</tspan><tspan x="667.2980833333332" dy="16.900000000000002">1 x 9x9 Embedded Multiplier</tspan><tspan x="667.2980833333332" dy="16.900000000000002">+ 24-bit accumulator</tspan></text>
+</g>
+<g class="node" data-id="SCORES" data-label="scores[0..9] (10 x int24)
++ Argmax Comparator -&gt; pred_class" data-shape="rectangle">
+  <rect x="667.154875" y="954" width="253.13499999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="793.7223749999999" y="980.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="793.7223749999999" dy="-3.9000000000000012">scores[0..9] (10 x int24)</tspan><tspan x="793.7223749999999" dy="16.900000000000002">+ Argmax Comparator -&gt; pred_class</tspan></text>
+</g>
+</svg>
